@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.db
+dist/
+.pytest_cache/
+test-results/
+playwright-report/
+server/data/
+assets/.venv/
+
+# private notes, never pushed
+*.local.md
