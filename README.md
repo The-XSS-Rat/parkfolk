@@ -32,6 +32,7 @@ The screenshots come from `client/shots/screenshots.spec.ts`. To take them again
 | `contracts/openapi.json` | The API contract, exported from the server. |
 | `assets/tools/` | The generator for the placeholder art. It writes the atlas to `client/public/assets/`. |
 | `docs/` | Design and plan. |
+| `perf/jmeter/` | JMeter load and soak plans for the API. |
 
 ## Run it locally
 
@@ -114,6 +115,8 @@ cd client && E2E_BASE_URL=http://127.0.0.1:8000 npx playwright test --project=se
 
 - `window.__game` runs actions through the same command layer as the UI. It can also read state, convert between tiles and screen pixels, and wait until the game is idle.
 - Every control has a `data-testid`. They are listed in [client/TESTIDS.md](client/TESTIDS.md).
+
+**Performance (JMeter):** load and soak plans for the server API are in [perf/jmeter/](perf/jmeter/README.md). Seed users first, and run them only against your own server.
 
 ## Art
 

@@ -12,3 +12,7 @@ assets/.venv/
 
 # private notes, never pushed
 *.local.md
+
+# JMeter: live session tokens and run output
+perf/jmeter/data/*.csv
+perf/jmeter/results/
